@@ -9,10 +9,10 @@
       </p>
    </description>
    <platform os="all" arch="noarch" version="1.8.8:2.9.9">
-      <package fileName="pi-pro-colors-20260719.tar.gz"
-               sha1="1b09321b9ab92d618e2714c06855087e885d1a8c"
+      <package fileName="pi-pro-colors-1.1.tar.gz"
+               sha1="909c32e481c7d5235414553c229749bb883ba4e3"
                type="script"
-               releaseDate="20260719">
+               releaseDate="202607192020">
          <title>
             pi-pro-colors 1.1
          </title>
